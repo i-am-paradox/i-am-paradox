@@ -44,6 +44,22 @@
 <tr>
 <td width="50%" valign="top">
 
+#### 🛡️ [usdt-sentinel](https://github.com/i-am-paradox/usdt-sentinel)
+High-assurance multi-chain USDT transaction verification and monitoring engine for BSC, Ethereum, and TRON. Strict watch-only architecture, dual-provider consensus, PostgreSQL advisory locking, and 352 passing tests.
+<br/>`Python 3.12` · `Web3.py` · `FastAPI` · `PostgreSQL` · `Aiogram 3` · [![CI](https://github.com/i-am-paradox/usdt-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/i-am-paradox/usdt-sentinel)
+
+</td>
+<td width="50%" valign="top">
+
+#### ⚡ [Paradox-HyperEngine](https://github.com/i-am-paradox/Paradox-HyperEngine)
+Industrial-grade high-concurrency multi-segmented download engine with native hardware acceleration (`aria2c`) and pure-Python multi-threaded fallback. Near-wire-speed downloads with automated SHA-256 verification.
+<br/>`Python` · `aria2` · `Async I/O` · `Multithreading` · `CLI` · [![CI](https://github.com/i-am-paradox/Paradox-HyperEngine/actions/workflows/ci.yml/badge.svg)](https://github.com/i-am-paradox/Paradox-HyperEngine)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### 🖐️ [stark-holographic-hud](https://github.com/i-am-paradox/stark-holographic-hud)
 Interactive 3D particle system driven by webcam hand tracking. Computer-vision + WebGL shaders at 60fps, zero server latency.
 <br/>`Three.js` · `MediaPipe Hands` · `WebGL`
@@ -63,22 +79,6 @@ Physics-based scrollytelling web experience with momentum scrolling, Framer Moti
 #### 🪙 [shenzhen-frontend](https://github.com/i-am-paradox/shenzhen-frontend)
 Web3 DApp on TON blockchain — tap-to-earn engine with row-level locking to prevent concurrency exploits.
 <br/>`TON` · `Telegram Mini App` · `Prisma` · `PostgreSQL`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🏥 [forever-foundation-backend](https://github.com/i-am-paradox/forever-foundation-backend)
-Microservices backend for charitable contributions. Idempotent webhooks, Auth0 RBAC, distributed ACID transactions.
-<br/>`NestJS` · `TypeScript` · `CockroachDB` · `PhonePe`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### ⚡ [paradox-finance-interface](https://github.com/i-am-paradox/paradox-finance-interface)
-Futuristic financial dashboard with holographic UI elements and automated deduction protocol visualizations.
-<br/>`HTML5` · `CSS3` · `JavaScript`
 
 </td>
 <td width="50%" valign="top">
@@ -111,6 +111,12 @@ Open-source LaTeX resume template with TikZ hexagonal radar graphs, gradient des
 <th align="center">Stars</th>
 </tr>
 <tr>
+<td><a href="https://github.com/gitleaks/gitleaks/pull/2294"><b>gitleaks / gitleaks</b></a></td>
+<td><code>Security / Secret Detection</code></td>
+<td>Anchor boolean and null literal false positives in generic rule (<b>Approved</b>)</td>
+<td><img src="https://img.shields.io/badge/16.5k+-0F172A?style=flat-square&logo=github&logoColor=34D399" /></td>
+</tr>
+<tr>
 <td><a href="https://github.com/projectdiscovery/nuclei-templates/pull/17350"><b>projectdiscovery / nuclei-templates</b></a></td>
 <td><code>Security / Exploit DB</code></td>
 <td>CVE-2026-10818 arbitrary file upload & CVE-2021-42392 templates</td>
@@ -121,6 +127,12 @@ Open-source LaTeX resume template with TikZ hexagonal radar graphs, gradient des
 <td><code>Python / CSS Engine</code></td>
 <td>CSS <code>text-emphasis</code> property parser & layout implementation</td>
 <td><img src="https://img.shields.io/badge/9.5k+-0F172A?style=flat-square&logo=github&logoColor=34D399" /></td>
+</tr>
+<tr>
+<td><a href="https://github.com/anchore/syft/pull/5380"><b>anchore / syft</b></a></td>
+<td><code>Go / SBOM Security</code></td>
+<td>Deduplicate packages in Bun lockfiles v0/v1 without drop</td>
+<td><img src="https://img.shields.io/badge/6.5k+-0F172A?style=flat-square&logo=github&logoColor=34D399" /></td>
 </tr>
 <tr>
 <td><a href="https://github.com/stdlib-js/stdlib"><b>stdlib-js / stdlib</b></a></td>
@@ -135,15 +147,15 @@ Open-source LaTeX resume template with TikZ hexagonal radar graphs, gradient des
 <td><img src="https://img.shields.io/badge/4.8k+-0F172A?style=flat-square&logo=github&logoColor=34D399" /></td>
 </tr>
 <tr>
-<td><a href="https://github.com/darnitdevorg/darnit/pull/537"><b>darnitdevorg / darnit</b></a></td>
+<td><a href="https://github.com/darnitdevorg/darnit/pull/745"><b>darnitdevorg / darnit</b></a></td>
 <td><code>Security / OpenSSF</code></td>
-<td>Organization compliance calculation & MCP server test suite</td>
+<td>Rule check cache fingerprinting & git tree audit (<b>Merged</b>); PR #633 hardened runner</td>
 <td><img src="https://img.shields.io/badge/OpenSSF-Tooling-0F172A?style=flat-square&logo=github&logoColor=38BDF8" /></td>
 </tr>
 <tr>
 <td><a href="https://github.com/ChelseaKR/tods-validate/pull/178"><b>ChelseaKR / tods-validate</b></a></td>
 <td><code>Transit / GTFS Engine</code></td>
-<td>Rule <code>TODS-W109</code> spec derivation & spec-watch conditional sync</td>
+<td>Rule <code>TODS-W109</code> spec derivation (<b>Merged</b>); PR #265 schema sync</td>
 <td><img src="https://img.shields.io/badge/Spec-Compliant-0F172A?style=flat-square&logo=github&logoColor=38BDF8" /></td>
 </tr>
 <tr>
