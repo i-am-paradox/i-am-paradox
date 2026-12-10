@@ -3,57 +3,56 @@
   <img src="./assets/orbit/saturn-orbit.gif" width="100%" alt="Four drifting planets above a quiet figure. Paradox, Security Researcher and Software &amp; Systems Engineer.">
 </picture>
 
-I'm **Paradox**, a security researcher and software engineer. I work across backend systems, mobile apps and developer tools. Two questions behind my projects: did the transfer really land, and did every byte arrive intact?
+<h2 align="center">About me</h2>
 
-[Portfolio ↗](https://i-am-paradox.github.io/aniwebiste/)　·　[Repositories ↗](https://github.com/i-am-paradox?tab=repositories)
+I'm **Paradox**, a security researcher and full-stack engineer. I work on web security, backend systems and mobile apps. My projects range from checking transactions across three blockchains to using a webcam to steer a field of particles.
 
+<p align="center"><a href="https://github.com/i-am-paradox?tab=repositories">Browse my repositories ↗</a>　·　<a href="https://play.google.com/store/apps/details?id=com.apex.apex_finance">Apex Finance on Google Play ↗</a></p>
 
-## ![Published app](assets/orbit/release.png)
+<h2 align="center">Selected builds</h2>
+
+<table><tr><td width="50%" valign="top">
+
+**[USDT Sentinel ↗](https://github.com/i-am-paradox/usdt-sentinel)**  
+A watch-only tool for verifying transfers and monitoring wallets across Ethereum, BSC and TRON.
+
+`Python`　`FastAPI`
+
+</td><td width="50%" valign="top">
+
+**[HyperEngine ↗](https://github.com/i-am-paradox/Paradox-HyperEngine)**  
+A segmented file downloader with native acceleration and a pure-Python fallback.
+
+`Python`　`aria2`
+
+</td></tr><tr><td valign="top">
+
+**[Stark HUD ↗](https://github.com/i-am-paradox/stark-holographic-hud)**  
+A webcam reads hand movements and turns them into controls for a 3D particle system.
+
+`Three.js`　`MediaPipe`
+
+</td><td valign="top">
 
 **[Apex Finance ↗](https://play.google.com/store/apps/details?id=com.apex.apex_finance)**  
-A personal finance manager for Android. Firebase handles sign-in, local encryption protects stored records, and biometric unlock keeps access convenient.
+A personal finance app for Android, published on Google Play.
 
+`Flutter`　`Android`
 
-## ![Project directory](assets/orbit/builds.png)
+</td></tr></table>
 
-<table>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://github.com/i-am-paradox/usdt-sentinel">USDT Sentinel ↗</a></strong><p>Checks two providers for agreement on USDT transfers across Ethereum, BSC and TRON.</p><code>Python · FastAPI</code></td>
-<td width="50%" valign="top"><strong><a href="https://github.com/i-am-paradox/Paradox-HyperEngine">HyperEngine ↗</a></strong><p>Downloads files in segments, then checks the result with SHA-256.</p><code>Python · aria2</code></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://github.com/i-am-paradox/stark-holographic-hud">Stark HUD ↗</a></strong><p>Turns webcam hand movements into a 3D particle interface.</p><code>Three.js · MediaPipe</code></td>
-<td width="50%" valign="top"><strong><a href="https://github.com/i-am-paradox/aniwebiste">Anime web experience ↗</a></strong><p>Uses scroll momentum and spatial typography to guide the reader through a scene.</p><code>TypeScript · Framer Motion</code></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://github.com/i-am-paradox/shenzhen-frontend">Shenzhen ↗</a></strong><p>A Telegram Mini App for TON with row-level locking for concurrent updates.</p><code>Prisma · PostgreSQL</code></td>
-<td width="50%" valign="top"><strong><a href="https://github.com/i-am-paradox/resume">LaTeX résumé ↗</a></strong><p>A typeset résumé template with custom radar charts drawn directly in TikZ.</p><code>LaTeX · TikZ</code></td>
-</tr>
-</table>
+<h2 align="center">Tech stack</h2>
 
-## ![Open-source contributions](assets/orbit/patches.png)
+<p align="center"><img src="./assets/orbit/toolkit.png" width="100%" alt="Systems: Python, C++, Rust. Backend: FastAPI, PostgreSQL, Docker. Interfaces: TypeScript, React, Flutter."></p>
 
-| Repository | Contribution |
+<h2 align="center">Open-source work</h2>
+
+| Pull request | What it changes |
 | --- | --- |
-| [gitleaks / gitleaks](https://github.com/gitleaks/gitleaks/pull/2294) | Anchor boolean and null literal false positives in generic rule (Approved) |
-| [projectdiscovery / nuclei-templates](https://github.com/projectdiscovery/nuclei-templates/pull/17350) | CVE-2026-10818 arbitrary file upload & CVE-2021-42392 templates |
-| [Kozea / WeasyPrint](https://github.com/Kozea/WeasyPrint/pull/2904) | CSS text-emphasis property parser & layout implementation |
-| [anchore / syft](https://github.com/anchore/syft/pull/5380) | Deduplicate packages in Bun lockfiles v0/v1 without drop |
-| [stdlib-js / stdlib](https://github.com/stdlib-js/stdlib) | Numerical library precision and documentation |
-| [confluentinc / confluent-kafka-python](https://github.com/confluentinc/confluent-kafka-python/pull/2342) | Read-only config() method with sensitive property redaction |
-| [darnitdevorg / darnit](https://github.com/darnitdevorg/darnit/pull/745) | Rule check cache fingerprinting & git tree audit (Merged); PR #633 hardened runner |
-| [ChelseaKR / tods-validate](https://github.com/ChelseaKR/tods-validate/pull/178) | Rule TODS-W109 spec derivation (Merged); PR #265 schema sync |
-| [MindfulSoftwareLLC / dartastic_opentelemetry_api](https://github.com/MindfulSoftwareLLC/dartastic_opentelemetry_api/pull/137) | W3C tracestate truncation & safe trace/span ID extraction |
-| [rustpunk / clinker](https://github.com/rustpunk/clinker/pull/1368) | Process signal handling & exit code 130 metrics propagation |
+| [Google OSV-Scanner #3286](https://github.com/google/osv-scanner/pull/3286) | Rejects CLI input that specifies multiple image targets. |
+| [darnit #745](https://github.com/darnitdevorg/darnit/pull/745) | Identifies which commits could not be verified when a gittuf check fails. |
+| [darnit #734](https://github.com/darnitdevorg/darnit/pull/734) | Loads a language pack on demand and names the plugin when registration fails. |
 
-## ![Engineering toolkit](assets/orbit/stack.png)
+<h2 align="center">GitHub activity</h2>
 
-| Area | Tools |
-| --- | --- |
-| Systems & automation | Rust · C++ · Python · Bash · Linux |
-| Backend & data | FastAPI · NestJS · PostgreSQL · Firebase · Docker |
-| Web & mobile | TypeScript · React · Next.js · Flutter · Dart |
-
-## ![Contribution activity](assets/orbit/activity.png)
-
-![Twelve-week snapshot of GitHub contributions with weekly counts and dates](assets/orbit/telemetry.png)
+<p align="center"><img width="100%" src="./assets/orbit/calendar.png" alt="GitHub activity snapshot from 2025-12-07 through 2026-12-11, with 921 contributions."></p>
