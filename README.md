@@ -1,33 +1,38 @@
-![Paradox — security research and software engineering, India](assets/redline/masthead.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbit/sky-still.png">
+  <img src="./assets/orbit/sky.gif" width="100%" alt="Paradox's orbital observatory. A lone figure watches a ringed planet above slowly spreading ripples.">
+</picture>
 
-<p align="center"><a href="https://i-am-paradox.github.io/aniwebiste/"><img alt="Portfolio" src="https://img.shields.io/badge/↗_PORTFOLIO-B31928?style=for-the-badge"></a> <a href="https://play.google.com/store/apps/details?id=com.apex.apex_finance"><img alt="App on Google Play" src="https://img.shields.io/badge/↗_GOOGLE_PLAY-B31928?style=for-the-badge"></a> <a href="https://github.com/i-am-paradox?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/↗_REPOSITORIES-B31928?style=for-the-badge"></a></p>
+```text
+~/paradox  $  whoami
+```
 
-<img align="left" width="32%" src="assets/redline/calling-card.png" alt="An ink-black top hat and a torn-paper mask">
+I'm **Paradox**, a security researcher and full-stack engineer from India. I hunt bugs in web applications and build tools for questions I want answered. Can two providers agree that a transfer landed? Can a downloader prove that the file arrived intact?
 
-### Who am I?
+[Portfolio ↗](https://i-am-paradox.github.io/aniwebiste/)　·　[Apex Finance on Google Play ↗](https://play.google.com/store/apps/details?id=com.apex.apex_finance)　·　[Repositories ↗](https://github.com/i-am-paradox?tab=repositories)
 
-I'm **Paradox**, a security researcher and full-stack engineer from India. I hunt bugs, build backend systems, and write mobile apps in Flutter. One of those apps, **Apex Finance**, made it onto Google Play.
+### 02　/　Workspace
 
-I like problems where a result can look right and still be wrong. Two nodes can disagree about a transaction. A download can finish with a corrupted segment. Those questions turned into two of my favourite builds below.
+<table><tr><td valign="top" width="40%"><pre>
+~/workspace
+├── security/
+│   └── usdt-sentinel
+├── systems/
+│   └── hyperengine
+└── graphics/
+    └── stark-hud
+</pre></td><td valign="top">
 
-<br clear="all">
+**[USDT Sentinel](https://github.com/i-am-paradox/usdt-sentinel)** compares transaction records from two providers across Ethereum, BSC and TRON.
 
-## Selected work
+**[HyperEngine](https://github.com/i-am-paradox/Paradox-HyperEngine)** downloads files in segments and checks the result with SHA-256.
 
-| Project | Inside the build |
-| --- | --- |
-| **[USDT Sentinel](https://github.com/i-am-paradox/usdt-sentinel)** | A watch-only transaction monitor that checks two providers for agreement across Ethereum, BSC and TRON. |
-| **[Paradox HyperEngine](https://github.com/i-am-paradox/Paradox-HyperEngine)** | A segmented downloader with an aria2 backend, a Python fallback and SHA-256 checks for completed files. |
-| **[Stark Holographic HUD](https://github.com/i-am-paradox/stark-holographic-hud)** | Move your hand in front of a webcam to steer a 3D particle system. Built with MediaPipe and WebGL. |
+**[Stark HUD](https://github.com/i-am-paradox/stark-holographic-hud)** turns webcam hand movements into a WebGL particle interface.
 
-## Contributions
+</td></tr></table>
 
-![GitHub contributions over twelve consecutive weeks, with dates and weekly totals](assets/redline/record.png)
+### 03　/　Telemetry
 
-Selected pull requests · [Gitleaks #2294](https://github.com/gitleaks/gitleaks/pull/2294) · [Nuclei Templates #17350](https://github.com/projectdiscovery/nuclei-templates/pull/17350) · [WeasyPrint #2904](https://github.com/Kozea/WeasyPrint/pull/2904) · [Syft #5380](https://github.com/anchore/syft/pull/5380)
+![Twelve weeks of GitHub contributions plotted as ASCII bars. Each column represents one week.](assets/orbit/telemetry.png)
 
-## The workbench
-
-| Systems &amp; tooling | Services &amp; data | Interfaces |
-| --- | --- | --- |
-| Python · C++ · Bash | FastAPI · PostgreSQL · Docker | TypeScript · React · Flutter |
+**Open-source pull requests**　[Gitleaks #2294](https://github.com/gitleaks/gitleaks/pull/2294) · [Nuclei Templates #17350](https://github.com/projectdiscovery/nuclei-templates/pull/17350) · [WeasyPrint #2904](https://github.com/Kozea/WeasyPrint/pull/2904) · [Syft #5380](https://github.com/anchore/syft/pull/5380)
