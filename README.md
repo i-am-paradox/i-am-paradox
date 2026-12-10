@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbit/sky-still.png">
-  <img src="./assets/orbit/sky.gif" width="100%" alt="Four drifting planets above a quiet figure. Paradox, Security Researcher and Software &amp; Systems Engineer.">
+  <img src="./assets/orbit/saturn-orbit.gif" width="100%" alt="Four drifting planets above a quiet figure. Paradox, Security Researcher and Software &amp; Systems Engineer.">
 </picture>
 
 I'm **Paradox**, a security researcher and software engineer. I work across backend systems, mobile apps and developer tools. Two questions behind my projects: did the transfer really land, and did every byte arrive intact?
