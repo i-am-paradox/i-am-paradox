@@ -7,7 +7,9 @@
 
 I'm **Paradox**, a security researcher and full-stack engineer. I work on web security, backend systems and mobile apps. My projects range from checking transactions across three blockchains to using a webcam to steer a field of particles.
 
-<p align="center"><a href="https://github.com/i-am-paradox?tab=repositories">Browse my repositories ↗</a>　·　<a href="https://play.google.com/store/apps/details?id=com.apex.apex_finance">Apex Finance on Google Play ↗</a></p>
+<h2 align="center">Connect</h2>
+
+<p align="center"><a href="https://github.com/i-am-paradox">GitHub · @i-am-paradox</a></p>
 
 <h2 align="center">Selected builds</h2>
 
