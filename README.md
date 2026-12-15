@@ -44,14 +44,14 @@
 <td width="50%" valign="top">
 
 #### 🛡️ [usdt-sentinel](https://github.com/i-am-paradox/usdt-sentinel)
-High-assurance multi-chain USDT transaction verification and monitoring engine for BSC, Ethereum, and TRON. Strict watch-only architecture, dual-provider consensus, PostgreSQL advisory locking.
+High-assurance multi-chain USDT verification engine for BSC, Ethereum, and TRON — watch-only architecture, dual-RPC consensus, and PostgreSQL advisory locking. Quickstart via `uv sync`; 352 tests passing in CI.
 <br/>`Python 3.12` · `Web3.py` · `FastAPI` · `PostgreSQL` · `Aiogram 3` · [![CI](https://github.com/i-am-paradox/usdt-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/i-am-paradox/usdt-sentinel)
 
 </td>
 <td width="50%" valign="top">
 
 #### ⚡ [Paradox-HyperEngine](https://github.com/i-am-paradox/Paradox-HyperEngine)
-Industrial-grade high-concurrency multi-segmented download engine with native hardware acceleration (`aria2c`) and pure-Python multi-threaded fallback. Near-wire-speed downloads with automated SHA-256 verification.
+Multi-segmented download engine with `aria2c` acceleration (up to 16 concurrent chunks), pure-Python HTTP Range fallback, and SHA-256 verification. Install via `pip install -e .`; 13 RFC 7233 tests passing in CI.
 <br/>`Python` · `aria2` · `Async I/O` · `Multithreading` · `CLI` · [![CI](https://github.com/i-am-paradox/Paradox-HyperEngine/actions/workflows/ci.yml/badge.svg)](https://github.com/i-am-paradox/Paradox-HyperEngine)
 
 </td>
@@ -60,15 +60,15 @@ Industrial-grade high-concurrency multi-segmented download engine with native ha
 <td width="50%" valign="top">
 
 #### 🖐️ [stark-holographic-hud](https://github.com/i-am-paradox/stark-holographic-hud)
-Interactive 3D particle system driven by webcam hand tracking. Computer-vision + WebGL shaders at 60fps, zero server latency.
+Interactive 3D particle HUD driven by webcam hand tracking using Three.js, WebGL shaders, and MediaPipe Hands.
 <br/>`Three.js` · `MediaPipe Hands` · `WebGL`
 
 </td>
 <td width="50%" valign="top">
 
-#### 🎬 [aniwebiste](https://github.com/i-am-paradox/aniwebiste)
-A scroll-driven keyboard website built with Framer Motion and Lenis.
-<br/>`TypeScript` · `Framer Motion` · `Lenis`
+#### 🍵 [paradox-tea](https://github.com/i-am-paradox/paradox-tea)
+Kinetic 227-frame HTML5 Canvas scrollytelling experience engineered with Next.js 16, GSAP ScrollTrigger, and Lenis — [Live Demo](https://i-am-paradox.github.io/paradox-tea/) deployed via GitHub Pages CI.
+<br/>`Next.js 16` · `HTML5 Canvas` · `GSAP` · `Lenis` · [![Deploy](https://github.com/i-am-paradox/paradox-tea/actions/workflows/deploy.yml/badge.svg)](https://github.com/i-am-paradox/paradox-tea/actions/workflows/deploy.yml)
 
 </td>
 </tr>
@@ -76,14 +76,14 @@ A scroll-driven keyboard website built with Framer Motion and Lenis.
 <td width="50%" valign="top">
 
 #### 🪙 [shenzhen-frontend](https://github.com/i-am-paradox/shenzhen-frontend)
-Web3 DApp on TON blockchain — tap-to-earn engine with row-level locking to prevent concurrency exploits.
+Telegram Mini App and TON Web3 DApp using Prisma row-level locking to prevent tap-to-earn concurrency race conditions.
 <br/>`TON` · `Telegram Mini App` · `Prisma` · `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
 
 #### 🚀 [resume](https://github.com/i-am-paradox/resume)
-Open-source LaTeX resume template with TikZ hexagonal radar graphs, gradient design, and clean typography.
+MIT-licensed LaTeX resume template with TikZ hexagonal radar charts, gradient accents, and vector typography.
 <br/>`LaTeX` · `TikZ` · `Vector Graphics`
 
 </td>
@@ -100,18 +100,37 @@ Open-source LaTeX resume template with TikZ hexagonal radar graphs, gradient des
 
 ### 📖 Open Source Contributions
 
+#### Merged Pull Requests
+
 <div align="center">
 
 <table width="100%">
-<tr><th>Repository</th><th>Pull request</th></tr>
-<tr><td><a href="https://github.com/gitleaks/gitleaks/pull/2294"><b>gitleaks / gitleaks</b></a></td><td>fix(config): group boolean and null alternation to anchor entire allowlist regex (fixes #2293)</td></tr>
-<tr><td><a href="https://github.com/projectdiscovery/nuclei-templates/pull/17350"><b>projectdiscovery / nuclei-templates</b></a></td><td>Add CVE-2026-10818 - WPForms Pro &lt;= 1.10.1.1 - Unauthenticated Arbitrary File Upload</td></tr>
-<tr><td><a href="https://github.com/Kozea/WeasyPrint/pull/2904"><b>Kozea / WeasyPrint</b></a></td><td>Support text-emphasis properties</td></tr>
-<tr><td><a href="https://github.com/anchore/syft/pull/5380"><b>anchore / syft</b></a></td><td>fix(javascript): retain production packages when bun.lock has duplicate names</td></tr>
-<tr><td><a href="https://github.com/confluentinc/confluent-kafka-python/pull/2342"><b>confluentinc / confluent-kafka-python</b></a></td><td>Add read-only config attribute to Consumer, Producer, ShareConsumer</td></tr>
-<tr><td><a href="https://github.com/darnitdevorg/darnit/pull/745"><b>darnitdevorg / darnit</b></a></td><td>fix(gittuf): report unverifiable commits in GT-02.01 fail message (fixes #679)</td></tr>
-<tr><td><a href="https://github.com/MindfulSoftwareLLC/dartastic_opentelemetry_api/pull/137"><b>MindfulSoftwareLLC / dartastic_opentelemetry_api</b></a></td><td>traceIdFrom and spanIdFrom return safe defaults instead of throwing</td></tr>
-<tr><td><a href="https://github.com/rustpunk/clinker/pull/1368"><b>rustpunk / clinker</b></a></td><td>docs: document exit code 130 in help text and metrics docs</td></tr>
+<tr><th>Repository</th><th>PR</th><th>What Changed &amp; Why It Mattered</th></tr>
+<tr><td><b>ChelseaKR / tods-validate</b></td><td><a href="https://github.com/ChelseaKR/tods-validate/pull/265">#265</a></td><td>Extended spec-drift presence matching to accept <code>required when</code> phrasing, preventing false schema-drift alarms after upstream TODS wording revisions.</td></tr>
+<tr><td><b>darnitdevorg / darnit</b></td><td><a href="https://github.com/darnitdevorg/darnit/pull/745">#745</a></td><td>Separated unverifiable commits from unsigned commits in <code>GT-02.01</code> signature checks so OpenSSF auditors can distinguish missing signer keys from policy failures.</td></tr>
+<tr><td><b>darnitdevorg / darnit</b></td><td><a href="https://github.com/darnitdevorg/darnit/pull/734">#734</a></td><td>Deferred tree-sitter language-pack imports out of handler registration and surfaced plugin context in errors, cutting eager startup overhead.</td></tr>
+<tr><td><b>darnitdevorg / darnit</b></td><td><a href="https://github.com/darnitdevorg/darnit/pull/658">#658</a></td><td>Enforced case-exact file probes and <code>(st_dev, st_ino)</code> file deduplication in the sieve engine, fixing false probe matches on macOS APFS and Windows NTFS.</td></tr>
+<tr><td><b>projectdiscovery / nuclei-templates</b></td><td><a href="https://github.com/projectdiscovery/nuclei-templates/pull/17350">#17350</a></td><td>Added detection template for CVE-2026-10818 (WPForms Pro &lt;= 1.10.1.1 unauthenticated arbitrary file upload) for automated vulnerability scanning.</td></tr>
+<tr><td><b>pulp / squeezer</b></td><td><a href="https://github.com/pulp/squeezer/pull/260">#260</a></td><td>Added configurable <code>api_root</code> with <code>SQUEEZER_API_ROOT</code> fallback across all 43 Ansible glue modules, enabling non-default Pulp paths without breaking replay suites.</td></tr>
+<tr><td><b>MindfulSoftwareLLC / dartastic_opentelemetry_api</b></td><td><a href="https://github.com/MindfulSoftwareLLC/dartastic_opentelemetry_api/pull/137">#137</a></td><td>Updated <code>traceIdFrom</code> and <code>spanIdFrom</code> to return safe invalid-ID defaults instead of throwing, matching OpenTelemetry API context rules.</td></tr>
+<tr><td><b>TrangPham / django-admin-confirm</b></td><td><a href="https://github.com/TrangPham/django-admin-confirm/pull/144">#144</a></td><td>Added three overridable confirmation-message hooks on <code>AdminConfirmMixin</code> so Django admins can customize prompts without subclassing internals.</td></tr>
+<tr><td><b>Talaljaber / Vibesafe</b></td><td><a href="https://github.com/Talaljaber/Vibesafe/pull/25">#25</a></td><td>Added a <code>dangerouslySetInnerHTML</code> XSS detector rule and tests so static scans catch unsafe raw HTML sinks.</td></tr>
+<tr><td><b>rustpunk / clinker</b></td><td><a href="https://github.com/rustpunk/clinker/pull/1368">#1368</a></td><td>Documented exit code <code>130</code> signal handling in CLI help output and <code>ExecutionMetrics</code> rustdocs to match runtime behavior.</td></tr>
+</table>
+
+</div>
+
+#### Active Open Pull Requests
+
+<div align="center">
+
+<table width="100%">
+<tr><th>Repository</th><th>PR</th><th>Status</th><th>Summary</th></tr>
+<tr><td><b>gitleaks / gitleaks</b></td><td><a href="https://github.com/gitleaks/gitleaks/pull/2294">#2294</a></td><td>Open (Approved)</td><td>Grouped <code>^(?:true|false|null)$</code> in the global allowlist regex so secrets containing <code>false</code> or starting with <code>true</code> are no longer skipped.</td></tr>
+<tr><td><b>anchore / syft</b></td><td><a href="https://github.com/anchore/syft/pull/5380">#5380</a></td><td>Open (In Review)</td><td>Unioned dependency sets across duplicate package names in <code>bun.lock</code> parsing so Go map iteration order no longer drops production packages.</td></tr>
+<tr><td><b>confluentinc / confluent-kafka-python</b></td><td><a href="https://github.com/confluentinc/confluent-kafka-python/pull/2342">#2342</a></td><td>Open (CI Green)</td><td>Added read-only <code>config(include_sensitive=False)</code> across Kafka clients with default credential redaction matching librdkafka's sensitive keys.</td></tr>
+<tr><td><b>darnitdevorg / darnit</b></td><td><a href="https://github.com/darnitdevorg/darnit/pull/633">#633</a></td><td>Open (In Review)</td><td>Routed read-side git calls through a hardened runner that neutralizes repository clean/process filters and pins <code>gpg.x509.program</code> during audits.</td></tr>
+<tr><td><b>pulp / squeezer</b></td><td><a href="https://github.com/pulp/squeezer/pull/259">#259</a></td><td>Open (In Review)</td><td>Added optional <code>autopublish</code> parameter to the <code>python_repository</code> Ansible module while keeping existing replay cassettes intact.</td></tr>
 </table>
 
 </div>
